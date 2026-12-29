@@ -14,7 +14,7 @@ I build deterministic evaluation harnesses, automated enterprise validation pipe
 
 ### Engineering & Domain Background
 
-* **Enterprise Knowledge Work:** SAP PLM & EPPM Consultant at GyanSys (Bayer transformation) — executed Wave-1 migration of **420+ enterprise projects** and built Python validation/audit pipelines covering **1,390 test cases**.
+* **Enterprise Knowledge Work:** Enterprise PLM & EPPM Consultant — executed Wave-1 migration of **420+ enterprise projects** and built Python validation/audit pipelines covering **1,390 test cases**.
 * **Security & Infrastructure:** B.Tech in CSE (Cybersecurity), Cisco CCNAv7, AWS Cloud Architecting, and Python/Scapy network-security & SIEM correlation tooling.
 
 ---
